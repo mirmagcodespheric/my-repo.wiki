@@ -1,0 +1,1 @@
+Model danych projektowany jest w oparciu o podejście warstwowe (raw, staged, curated). Dane źródłowe ładowane są do warstwy surowej, przetwarzane w Databricks, a następnie udostępniane do analizy w modelach analitycznych Power BI. Schematy danych oraz zależności dokumentowane są w repozytorium.
