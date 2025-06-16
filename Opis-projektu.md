@@ -1,0 +1,1 @@
+Projekt zawiera definicje infrastruktury i komponentów danych dla hurtowni danych opartej na usługach Azure, w tym Azure Data Factory, Azure Databricks i Power BI. Repozytorium obejmuje Infrastructure as Code, pipeline’y przetwarzania danych oraz konfiguracje raportowania.
