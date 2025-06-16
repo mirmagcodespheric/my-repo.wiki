@@ -1,0 +1,1 @@
+Infrastruktura definiowana za pomocą Terraform/Bicep obejmuje kluczowe zasoby Azure: Data Lake Storage, Azure Data Factory, Azure Databricks, SQL Database oraz Power BI Embedded. Każdy komponent konfigurowany jest zgodnie z wymaganiami bezpieczeństwa, skalowalności i automatyzacji.
